@@ -1,0 +1,25 @@
+{
+  "events": {
+    "imlek": "otomatis",
+    "valentine": "otomatis",
+    "lebaran": "otomatis",
+    "easter": "otomatis",
+    "ocean": "otomatis",
+    "merdeka": "otomatis",
+    "halloween": "otomatis",
+    "christmas": "otomatis",
+
+    "lanterns": "otomatis",
+    "race": "otomatis",
+    "kitchen": "otomatis",
+    "concert": "otomatis",
+    "garden": "otomatis",
+    "post": "otomatis",
+    "whale": "otomatis",
+    "detective": "otomatis",
+    "pyjama": "otomatis",
+    "pirate": "otomatis",
+    "kites": "otomatis",
+    "library": "otomatis"
+  }
+}
